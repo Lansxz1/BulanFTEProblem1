@@ -1,0 +1,13 @@
+C:\Users\kristofferlancebulan\OneDrive - smu.edu.ph\Lancefiles\BulanFTEProblem1\BulanFTEProblem1\bin\Debug\BulanFTEProblem1.exe.config
+C:\Users\kristofferlancebulan\OneDrive - smu.edu.ph\Lancefiles\BulanFTEProblem1\BulanFTEProblem1\bin\Debug\BulanFTEProblem1.exe
+C:\Users\kristofferlancebulan\OneDrive - smu.edu.ph\Lancefiles\BulanFTEProblem1\BulanFTEProblem1\bin\Debug\BulanFTEProblem1.pdb
+C:\Users\kristofferlancebulan\OneDrive - smu.edu.ph\Lancefiles\BulanFTEProblem1\BulanFTEProblem1\bin\Debug\BulanFTEProblem1.xml
+C:\Users\kristofferlancebulan\OneDrive - smu.edu.ph\Lancefiles\BulanFTEProblem1\BulanFTEProblem1\obj\Debug\BulanFTEProblem1.vbproj.AssemblyReference.cache
+C:\Users\kristofferlancebulan\OneDrive - smu.edu.ph\Lancefiles\BulanFTEProblem1\BulanFTEProblem1\obj\Debug\BulanFTEProblem1.vbproj.SuggestedBindingRedirects.cache
+C:\Users\kristofferlancebulan\OneDrive - smu.edu.ph\Lancefiles\BulanFTEProblem1\BulanFTEProblem1\obj\Debug\BulanFTEProblem1.Form1.resources
+C:\Users\kristofferlancebulan\OneDrive - smu.edu.ph\Lancefiles\BulanFTEProblem1\BulanFTEProblem1\obj\Debug\BulanFTEProblem1.Resources.resources
+C:\Users\kristofferlancebulan\OneDrive - smu.edu.ph\Lancefiles\BulanFTEProblem1\BulanFTEProblem1\obj\Debug\BulanFTEProblem1.vbproj.GenerateResource.cache
+C:\Users\kristofferlancebulan\OneDrive - smu.edu.ph\Lancefiles\BulanFTEProblem1\BulanFTEProblem1\obj\Debug\BulanFTEProblem1.vbproj.CoreCompileInputs.cache
+C:\Users\kristofferlancebulan\OneDrive - smu.edu.ph\Lancefiles\BulanFTEProblem1\BulanFTEProblem1\obj\Debug\BulanFTEProblem1.exe
+C:\Users\kristofferlancebulan\OneDrive - smu.edu.ph\Lancefiles\BulanFTEProblem1\BulanFTEProblem1\obj\Debug\BulanFTEProblem1.xml
+C:\Users\kristofferlancebulan\OneDrive - smu.edu.ph\Lancefiles\BulanFTEProblem1\BulanFTEProblem1\obj\Debug\BulanFTEProblem1.pdb
