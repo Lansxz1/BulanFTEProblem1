@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33110.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "BulanFTEProblem1", "BulanFTEProblem1\BulanFTEProblem1.vbproj", "{6F6948C1-414D-43A2-8A0C-6B5A6E86B46D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6F6948C1-414D-43A2-8A0C-6B5A6E86B46D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F6948C1-414D-43A2-8A0C-6B5A6E86B46D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F6948C1-414D-43A2-8A0C-6B5A6E86B46D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F6948C1-414D-43A2-8A0C-6B5A6E86B46D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {60B8242D-B301-4645-B8D4-F68C155C423F}
+	EndGlobalSection
+EndGlobal
